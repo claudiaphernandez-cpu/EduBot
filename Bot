@@ -1,0 +1,23 @@
+print("👋 ¡Hola! Soy tu asistente educativo.")
+print("Hoy vamos a repasar conceptos básicos de matemáticas.")
+score = 0
+respuesta1 = input("¿Cuánto es 7 x 8? ")
+if respuesta1 == "56":
+    print("✅ ¡Correcto!")
+    score += 1
+else:
+    print("❌ No es correcto. La respuesta correcta es 56.")
+respuesta2 = input("¿Qué es una fracción? (a) parte de un todo (b) número entero (c) símbolo ")
+if respuesta2.lower() == "a":
+    print("✅ ¡Muy bien!")
+    score += 1
+else:
+    print("❌ Incorrecto. La respuesta correcta es (a).")
+
+print(f"Obtuviste {score} de 2 respuestas correctas.")
+if score == 2:
+    print("🎉 ¡Excelente trabajo!")
+elif score == 1:
+    print("👍 Bien, pero puedes mejorar.")
+else:
+    print("📚 Sigue estudiando, ¡tú puedes!")
